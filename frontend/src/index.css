@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #0f0a1e;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #1a0f3c;
+}
+::-webkit-scrollbar-thumb {
+  background: #4c1d95;
+  border-radius: 2px;
+}
+
+/* Wave bar for microphone animation */
+.wave-bar {
+  display: inline-block;
+  width: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(to top, #7c3aed, #c084fc);
+  transform-origin: bottom;
+}
+
+/* Interpretation text formatting */
+.interpretation strong {
+  color: #fbbf24;
+  font-weight: 700;
+}
+.interpretation em {
+  color: #c084fc;
+  font-style: italic;
+}
